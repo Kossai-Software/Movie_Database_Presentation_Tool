@@ -1,0 +1,14 @@
+-- This file documents the Python-based cleaning step.
+-- Recommended command from project root:
+-- python database/scripts/clean_kaggle_movies.py
+
+-- Output files created in database/cleaned_data:
+-- cleaned_movies.csv
+-- cleaned_genres.csv
+-- cleaned_people.csv
+-- cleaned_movie_genres.csv
+-- cleaned_movie_cast.csv
+-- cleaned_movie_crew.csv
+-- cleaned_directors.csv
+-- cleaned_production_companies.csv
+-- cleaned_movie_production_companies.csv

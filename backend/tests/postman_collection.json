@@ -1,0 +1,43 @@
+{
+  "info": {
+    "name": "CineVault API",
+    "_postman_id": "cinevault-api-demo",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Health",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/health"
+      }
+    },
+    {
+      "name": "Movies",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/movies"
+      }
+    },
+    {
+      "name": "Movie by ID",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/movies/155"
+      }
+    },
+    {
+      "name": "Analytics",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/movies/analytics"
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3333"
+    }
+  ]
+}

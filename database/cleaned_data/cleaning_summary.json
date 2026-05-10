@@ -1,0 +1,12 @@
+{
+  "movies": 45430,
+  "genres": 20,
+  "people": 353324,
+  "movie_genres": 91006,
+  "movie_cast": 562008,
+  "movie_crew": 463806,
+  "directors": 48996,
+  "production_companies": 23692,
+  "movie_production_companies": 70464,
+  "keywords_file_present": true
+}
